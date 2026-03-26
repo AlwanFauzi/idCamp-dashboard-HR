@@ -45,6 +45,7 @@ Thumbs.db
 *.db
 *.db-*
 metabase.db.mv.db
+!metabase.db.mv.db
 
 
 # Metabase local storage
